@@ -1,0 +1,17 @@
+package:
+  name: spec-bun
+  dependencies:
+    - prelude
+    - effect
+    - aff
+    - aff-promise
+    - identity
+    - maybe
+    - either
+    - newtype
+    - spec
+    - foldable-traversable
+
+workspace:
+  packageSet:
+    registry: 72.0.1
